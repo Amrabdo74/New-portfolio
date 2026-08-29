@@ -39,7 +39,7 @@ const Hero = () => {
           />
           <FadeText
             className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl"
-            text="Hi! I'm Amr abdo, a Front-End Developer with React & Next.js"
+            text="Hi! I'm Amr Abdo, a Full-Stack Developer with Node.js, React & Next.js"
             direction="up"
             framerProps={{
               show: { transition: { delay: 0.3 } },

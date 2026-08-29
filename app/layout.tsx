@@ -2,33 +2,36 @@ import type { Metadata } from "next";
 import "./globals.css";
 import ScrollUp from "@/components/ScrollUp";
 import localFont from "next/font/local";
+import { SITE_URL } from "@/lib/site";
 
 const cairo = localFont({
   src: "./fonts/Cairo-Bold.woff2",
   variable: "--cairo",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://www.amrabdo.me";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Amr Abdo | Frontend Developer",
+    default: "Amr Abdo | Full-Stack Developer",
     template: "%s | Amr Abdo",
   },
   description:
-    "Amr Abdo is a frontend developer specializing in React, Next.js, and modern UI/UX, building fast, responsive websites and dashboards for brands in Egypt, Turkey, and Saudi Arabia.",
+    "Amr Abdo is a full-stack developer specializing in Node.js, React, and Next.js, building APIs, databases, and fast, responsive websites and dashboards for brands in Egypt, Turkey, and Saudi Arabia.",
   icons: {
     icon: "/favicon.ico",
   },
   keywords: [
     "Amr Abdo",
     "Amr Abdo portfolio",
+    "full stack developer",
+    "full-stack developer",
+    "Node.js developer",
     "frontend developer",
-    "front-end developer",
     "React developer",
     "Next.js developer",
+    "Express",
+    "PostgreSQL",
+    "Prisma",
     "web developer",
     "Saudi Arabia developer",
     "Egypt developer",
@@ -36,14 +39,14 @@ export const metadata: Metadata = {
     "TypeScript",
     "React",
     "Next.js",
-    "UI developer",
+    "Node.js",
     "web performance",
     "SEO",
   ],
   openGraph: {
-    title: "Amr Abdo | Frontend Developer",
+    title: "Amr Abdo | Full-Stack Developer",
     description:
-      "Portfolio of Amr Abdo, a frontend developer crafting fast, responsive web experiences with React, Next.js, and modern tooling.",
+      "Portfolio of Amr Abdo, a full-stack developer building APIs and web apps with Node.js, React, and Next.js.",
     url: "/",
     siteName: "Amr Abdo Portfolio",
     images: [
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
         url: "/amr.jpg",
         width: 1200,
         height: 630,
-        alt: "Amr Abdo - Frontend Developer",
+        alt: "Amr Abdo - Full-Stack Developer",
       },
     ],
     locale: "en_US",
@@ -59,9 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Amr Abdo | Frontend Developer",
+    title: "Amr Abdo | Full-Stack Developer",
     description:
-      "Portfolio of Amr Abdo, a frontend developer crafting fast, responsive web experiences with React, Next.js, and modern tooling.",
+      "Portfolio of Amr Abdo, a full-stack developer building APIs and web apps with Node.js, React, and Next.js.",
     images: ["/amr.jpg"],
   },
   robots: {

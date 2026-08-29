@@ -25,12 +25,11 @@ function About() {
             </div>
             <div className="!leading-relaxed text-sm md:text-lg flex-1 text-start">
           <p>
-          I am Front-End developer with solid knowledge and experience in HTML, CSS, JavaScript, jQuery,
-Bootstrap, Tailwind, React, and Redux. Currently working as a Front-End Developer, I am passionate
-about creating user-friendly and efficient web applications. I aim to contribute to the success of my
-future employers and further develop my skills in a dynamic work environment. I am actively seeking a
-better opportunity to advance my career and make significant contributions to a forward-thinking
-company.
+            I am a Full-Stack Developer with experience building complete web
+            applications using Node.js, Express, PostgreSQL, Prisma, React, and
+            Next.js. I design REST APIs, connect databases, deploy apps to a
+            server, and configure domains — plus fast, user-friendly interfaces
+            with HTML, CSS, JavaScript, Tailwind, and Redux.
           </p>
               <div className="flex flex-col md:flex-row flex-wrap gap-10 mt-5 w-full justify-between">
                 {aboutData.map((item, i) => (

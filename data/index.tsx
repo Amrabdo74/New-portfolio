@@ -1,5 +1,12 @@
 import { AiOutlineApi, AiOutlineGlobal } from "react-icons/ai";
-import { FaJsSquare, FaMobileAlt, FaSearch } from "react-icons/fa";
+import {
+  FaJsSquare,
+  FaLinux,
+  FaMobileAlt,
+  FaNodeJs,
+  FaSearch,
+  FaServer,
+} from "react-icons/fa";
 import {
   FaCss3,
   FaFacebook,
@@ -11,13 +18,17 @@ import {
   FaReact,
   FaWhatsapp,
 } from "react-icons/fa6";
-import { MdOutlineSpeed } from "react-icons/md";
+import { MdDns, MdOutlineSpeed } from "react-icons/md";
 import {
   SiAxios,
   SiBootstrap,
+  SiDocker,
+  SiExpress,
   SiFramer,
   SiGraphql,
   SiNextdotjs,
+  SiPostgresql,
+  SiPrisma,
   SiRedux,
   SiSass,
   SiStyledcomponents,
@@ -183,9 +194,9 @@ export const cvUrl =
 //   },
 // ];
 const date = new Date();
-const yearsOfExperience = date.getFullYear() - 2023;
-const projectsCompleted = 15;
-const clients = 5;
+const yearsOfExperience = date.getFullYear() - 2022;
+const projectsCompleted = 25;
+const clients = 25;
 
 export const aboutData = [
   {
@@ -210,6 +221,12 @@ export const navItems = [
 ];
 
 export const skills = [
+  { id: 21, icon: <FaNodeJs />, text: "Node.js" },
+  { id: 22, icon: <SiExpress />, text: "Express" },
+  { id: 23, icon: <SiPostgresql />, text: "PostgreSQL" },
+  { id: 24, icon: <SiPrisma />, text: "Prisma" },
+  { id: 25, icon: <FaServer />, text: "Server Deployment" },
+  { id: 26, icon: <MdDns />, text: "Domain Configuration" },
   { id: 1, icon: <SiNextdotjs />, text: "Next.js" },
   { id: 2, icon: <SiTypescript />, text: "TypeScript" },
   { id: 3, icon: <FaReact />, text: "React.js" },
@@ -230,6 +247,8 @@ export const skills = [
   { id: 18, icon: <MdOutlineSpeed />, text: "Web Performance Optimization" },
   { id: 19, icon: <FaMobileAlt />, text: "Responsive Design" },
   { id: 20, icon: <AiOutlineGlobal />, text: "Cross-Browser Compatibility" },
+  { id: 27, icon: <SiDocker />, text: "Docker" },
+  { id: 28, icon: <FaLinux />, text: "Linux" },
 ];
 
 export const socialMedia = [
