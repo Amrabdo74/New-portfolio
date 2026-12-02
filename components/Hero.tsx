@@ -53,7 +53,7 @@ const Hero = () => {
             }}
           >
             <div className="flex gap-5 mt-5 md:mt-0">
-              <Link href={cvUrl}>
+              <Link href={cvUrl} target="_blank" rel="noopener noreferrer">
                 <MagicButton
                   title="Download CV"
                   icon={<FaLocationArrow />}
