@@ -37,8 +37,7 @@ import {
 } from "react-icons/si";
 import { z } from "zod";
 
-export const cvUrl =
-  "https://drive.google.com/file/d/1khp3Ph8gCyudKUGOTx-8Y8BZDZs-zLUw/view";
+export const cvUrl = "/Amr-Mohamed-FullStack-CV.pdf";
 
 // export const reviews = [
 //   {
