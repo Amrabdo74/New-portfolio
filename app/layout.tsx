@@ -51,9 +51,10 @@ export const metadata: Metadata = {
     siteName: "Amr Abdo Portfolio",
     images: [
       {
-        url: "/amr.jpg",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
+        type: "image/jpeg",
         alt: "Amr Abdo - Full-Stack Developer",
       },
     ],
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
     title: "Amr Abdo | Full-Stack Developer",
     description:
       "Portfolio of Amr Abdo, a full-stack developer building APIs and web apps with Node.js, React, and Next.js.",
-    images: ["/amr.jpg"],
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
