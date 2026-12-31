@@ -41,6 +41,10 @@ const AVAILABLE_ICONS = [
   { path: "/clerk.svg", label: "Clerk" },
   { path: "/bootstrap-4.svg", label: "Bootstrap" },
   { path: "/framer-motion.svg", label: "Framer Motion" },
+  { path: "/laravel.svg", label: "Laravel" },
+  { path: "/mysql.svg", label: "MySQL" },
+  { path: "/vue.svg", label: "Vue.js" },
+  { path: "/sass.svg", label: "Sass" },
 ];
 
 type Project = {
